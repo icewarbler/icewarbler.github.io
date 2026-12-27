@@ -31,7 +31,7 @@ export default function Banner() {
                         I&apos;m a recent graduate from UIUC, with a degree in engineering
                         physics and a minor in computer science. My favorite programming languages are python, C++,
                         and C, and I also love messing around with SQL queries. Beyond programming, I&apos;m really into
-                        all types of visual art: drawing, oil painting, digital — pretty much everything! Thanks for vising,
+                        all types of visual art: drawing, oil painting, digital — pretty much everything! Thanks for visiting,
                         and have a nice stay :)
                         </p>
                         <p>
