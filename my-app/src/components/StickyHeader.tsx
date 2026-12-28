@@ -11,8 +11,8 @@ export default function StickyHeader() {
         <a href="/repos" className="px-4 py-2 hover:rounded hover:bg-gray-100 transition">
           Repos
         </a>
-        <a href="/videos" className="px-4 py-2 hover:rounded hover:bg-gray-100 transition">
-          Videos
+        <a href="/about" className="px-4 py-2 hover:rounded hover:bg-gray-100 transition">
+          About
         </a>
       </nav>
     </header>

@@ -34,11 +34,6 @@ export default function Banner() {
                         all types of visual art: drawing, oil painting, digital — pretty much everything! Thanks for visiting,
                         and have a nice stay :)
                         </p>
-                        <p>
-                        <i>This website is currently under construction! I have other projects I&apos;m 
-                          working on right now, so be sure to check them out under the &quot;repos&quot; section!
-                        </i>
-                        </p>
                     </div>
                     <figure className="flex h-auto flex flex-col">
                         <Image

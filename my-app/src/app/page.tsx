@@ -1,6 +1,7 @@
 import StickyHeader from '../components/StickyHeader'
 import Banner from '@/components/Banner'
 import Middle from '@/components/Middle'
+import About from '@/components/About'
 import End from '@/components/End'
 
 // type BoxProps = {
@@ -21,6 +22,7 @@ export default function Home() {
     <>
     <StickyHeader />
     <Banner />
+    <About />
     <Middle />
     <End />
     { }
