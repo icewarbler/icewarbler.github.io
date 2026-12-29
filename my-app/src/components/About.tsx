@@ -50,7 +50,7 @@ export default function About() {
                     <figure className="flex h-auto flex flex-col">
                         <Image
                             className="flex mr-[80px] w-80 h-auto"
-                            src="/youtube-logo.jpg"
+                            src="/beluga_above.jpg"
                             alt="Beau"
                             width={150}
                             height={150}

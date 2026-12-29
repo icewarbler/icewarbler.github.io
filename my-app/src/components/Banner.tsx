@@ -45,9 +45,9 @@ export default function Banner() {
                             priority
                             unoptimized
                         />
-                        <p className="ml-[150px]">
-                            <i>Me!</i>
-                        </p>
+                        <figcaption className="text-center">
+                          <i>Me circa 2022</i>
+                        </figcaption>
                     </figure>
                 </div>
             </Box>
