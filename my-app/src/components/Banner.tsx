@@ -33,6 +33,7 @@ export default function Banner() {
         text-black 
         h-[500px] 
         py-10
+        w-full
       "
       style={{ backgroundImage: "url('/lake_banner.jpg')" }}
     >
@@ -41,23 +42,26 @@ export default function Banner() {
               h-full  
               mx-auto 
               px-4 
-              w-[80%]
+              w-[80%] max-w-[1000px]
+              overflow-x-auto
             ">
                 <div className="
-                  flex flex-row 
-                  justify-center 
+                  flex flex-col md:flex-row 
+                  justify-start
                   items-start 
-                  w-full
+                  w-full min-w-0
                 ">
                     <div className="
+                      order-2 md:order-1
                       flex flex-col 
                       gap-4 
-                      w-[800px] 
-                      pr-[40px] 
-                      items-start text-start
+                      w-full min-w-0 md:max-w-[800px]  
+                      px-2 md:px-0  
+                      items-start 
+                      text-start
                     ">
                         <h1 className="text-4xl font-bold">Hi, I&apos;m Beau!</h1>
-                        <p className="text-base leading-relaxed mb-[10px]">
+                        <p className="text-base leading-relaxed">
                         I&apos;m a recent graduate from UIUC, with a degree in engineering
                         physics and a minor in computer science. My favorite programming languages are python, C++,
                         and C, and I also love messing around with SQL queries. Beyond programming, I&apos;m really into
@@ -66,6 +70,7 @@ export default function Banner() {
                         </p>
                     </div>
                     <figure className="
+                      order-1 md:order-2
                       flex flex-col 
                       h-auto
                     ">

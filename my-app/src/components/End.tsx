@@ -11,7 +11,14 @@ type BoxProps = {
 
 function Box({ children, className = "" }: BoxProps) {
   return (
-    <div className={`bg-gray-200/50 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
+    <div className={`
+      bg-gray-200/50 
+      border border-gray-400 
+      rounded-md 
+      p-4 
+      shadow-md 
+      ${className}
+    `}>
       {children}
     </div>
   );
@@ -32,7 +39,7 @@ function Arrow() {
   )
 }
 
-export default function Banner() {
+export default function End() {
   return (
      <div className="
       bg-white bg-center bg-cover 
@@ -45,12 +52,12 @@ export default function Banner() {
               h-full  
               mx-auto 
               px-4 
-              w-[80%] 
+              w-[80%] max-w-[1000px]
               overflow-x-auto
             ">
                 <div className="
                   flex flex-col md:flex-row 
-                  justify-center 
+                  justify-start
                   items-start 
                   w-full
                 ">
@@ -58,8 +65,8 @@ export default function Banner() {
                       order-2 md:order-1 
                       flex flex-col 
                       gap-4 
-                      w-[800px] 
-                      pr-[40px] 
+                      w-full min-w-0 md:max-w-[800px]  
+                      px-2 md:px-0  
                       items-start 
                       text-start
                     ">
@@ -67,13 +74,13 @@ export default function Banner() {
                         <p className="text-base leading-relaxed">
                         My father&apos;s youtube videos — mostly ghost-hunting and cemetery exploration. 
                         </p>
-                        <Link 
-                          href="/videos" 
+                        <Link href="/videos" 
                           className="
-                            flex col-row 
+                            inline-flex 
+                            items-center 
+                            gap-2 
                             bg-transparent hover:bg-blue-500 
-                            text-blue-700 
-                            font-semibold hover:text-white 
+                            text-blue-700 font-semibold hover:text-white 
                             py-2 px-4 
                             border border-blue-500 hover:border-transparent 
                             rounded

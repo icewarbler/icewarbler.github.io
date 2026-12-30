@@ -47,12 +47,18 @@ export default function About() {
       h-[500px] 
       py-10
     ">
-            <Box className="flex flex-row h-full  mx-auto px-4 w-[80%] max-w-[1000px]">
+            <Box className="
+              flex flex-row
+              h-full
+              mx-auto 
+              px-4 
+              w-[80%] max-w-[1000px]
+              overflow-x-auto
+            ">
                 <div className="
                   flex flex-col md:flex-row 
-                  justify-center 
-                  items-center md:items-start 
-                  gap-6 
+                  justify-start
+                  items-start 
                   w-full min-w-0
                 ">
                     <div className="
@@ -61,7 +67,8 @@ export default function About() {
                       gap-4 
                       w-full min-w-0 md:max-w-[800px] 
                       px-2 md:px-0 
-                      items-start text-start
+                      items-start 
+                      text-start
                     ">
                         <h1 className="text-4xl font-bold">About Me</h1>
                         <p className="text-base leading-relaxed">
@@ -83,15 +90,16 @@ export default function About() {
                     </div>
                     <figure className="
                       order-1 md:order-2 
+                      h-auto
                       w-full max-w-[320px] min-w-0 
                       shrink
                     ">
                         <Image
                             className="
-                              w-full max-w-[320px] 
-                              h-auto 
-                              object-contain 
-                              shrink
+                              flex 
+                              mr-[80px] 
+                              w-80
+                              h-auto
                               "
                             src="/beluga_doodle.jpg"
                             alt="Beluga Whale"

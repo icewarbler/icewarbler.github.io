@@ -25,7 +25,7 @@ function Project({title, description, tools, image, children }: ProjectProps) {
     <div className="border-b border-gray-300 py-4">
       <button
         onClick={() => setExpanded(!expanded)}
-        className="w-full flex items-center gap-6 text-left"
+        className="w-full flex flex-col md:flex-row items-center gap-6 text-left"
       >
         <div className="flex items-center gap-4 shrink-0">
             <span className="text-2xl text-center w-6">
@@ -39,7 +39,7 @@ function Project({title, description, tools, image, children }: ProjectProps) {
                 className="rounded-md w-40 h-30 object-cover"
             />
         </div>
-        <div className="flex flex-col w-[500px]">
+        <div className="flex flex-col w-full min-w-0">
           <h2 className="text-xl font-semibold">{title}</h2>
           <p className="text-sm text-gray-600">{description}</p>
           <br />
@@ -82,48 +82,50 @@ export default function Home() {
                   as computer science courses. Here&apos;s some of the courses I&apos;ve taken, in chronological order:
                 </p>
                 <br />
-                <table className="w-full lg:w-3/4 mx-auto border border-black">
-                  <thead>
-                    <tr className="border-b border-black">
-                      <th className="px-4 py-3 text-center border-r border-black">Computer Science</th>
-                      <th className="px-4 py-3 text-center">Physics/Math</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td className="px-4 py-3 text-center border-r border-black">Discrete Structures</td>
-                      <td className="px-4 py-3 text-center">Differential Equations</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 text-center border-r border-black">Data Structures</td>
-                      <td className="px-4 py-3 text-center">Linear Algebra</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 text-center border-r border-black">Computer Architecture</td>
-                      <td className="px-4 py-3 text-center">Relativity and Math Applications</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 text-center border-r border-black">System Programming</td>
-                      <td className="px-4 py-3 text-center">Classical Mechanics I/II</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 text-center border-r border-black">Numerical Analysis</td>
-                      <td className="px-4 py-3 text-center">Electromagnetic Fields I/II</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 text-center border-r border-black">Database Systems</td>
-                      <td className="px-4 py-3 text-center">Thermal and Statistical Physics</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 border-r border-black"></td>
-                      <td className="px-4 py-3 text-center">Electronic Circuits Lab</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 border-r border-black"></td>
-                      <td className="px-4 py-3 text-center">Quantum Physics I/II</td>
-                    </tr>
-                  </tbody>
-                </table>
+                <div className="w-full overflow-x-auto">
+                  <table className="w-full lg:w-3/4 mx-auto border border-black">
+                    <thead>
+                      <tr className="border-b border-black">
+                        <th className="px-4 py-3 text-center border-r border-black">Computer Science</th>
+                        <th className="px-4 py-3 text-center">Physics/Math</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td className="px-4 py-3 text-center border-r border-black">Discrete Structures</td>
+                        <td className="px-4 py-3 text-center">Differential Equations</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 text-center border-r border-black">Data Structures</td>
+                        <td className="px-4 py-3 text-center">Linear Algebra</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 text-center border-r border-black">Computer Architecture</td>
+                        <td className="px-4 py-3 text-center">Relativity and Math Applications</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 text-center border-r border-black">System Programming</td>
+                        <td className="px-4 py-3 text-center">Classical Mechanics I/II</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 text-center border-r border-black">Numerical Analysis</td>
+                        <td className="px-4 py-3 text-center">Electromagnetic Fields I/II</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 text-center border-r border-black">Database Systems</td>
+                        <td className="px-4 py-3 text-center">Thermal and Statistical Physics</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 border-r border-black"></td>
+                        <td className="px-4 py-3 text-center">Electronic Circuits Lab</td>
+                      </tr>
+                      <tr>
+                        <td className="px-4 py-3 border-r border-black"></td>
+                        <td className="px-4 py-3 text-center">Quantum Physics I/II</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
 
                 <br />
 

@@ -51,11 +51,12 @@ export default function Middle() {
               h-full  
               mx-auto 
               px-4 
-              w-[80%]
+              w-[80%] max-w-[1000px]
+              overflow-x-auto
             ">
                 <div className="
                   flex flex-col md:flex-row 
-                  justify-center 
+                  justify-start
                   items-start 
                   w-full
                 ">
@@ -79,10 +80,11 @@ export default function Middle() {
                         />
                     </figure>
                     <div className="
+                      order-1 md:order-2
                       flex flex-col 
-                      pl-[10px] pr-[40px]
                       gap-4 
-                      w-[800px] 
+                      w-full min-w-0 md:max-w-[800px] 
+                      px-2 md:px-0 
                       items-start 
                       text-start
                     ">

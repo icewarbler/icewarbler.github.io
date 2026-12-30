@@ -59,7 +59,7 @@ function RepoList() {
         <div key={repo.id} className="flex justify-center">
           <Box className="flex mt-[20px] w-[80%]">
             <li>
-              <div className="flex flex-row">
+              <div className="flex flex-col md:flex-row">
                 <figure>
                   <Image
                     className="flex mr-[80px] w-40 h-auto"
