@@ -11,7 +11,15 @@ type BoxProps = {
 
 function Box({ children, className = "" }: BoxProps) {
   return (
-    <div className={`w-[700px] h-[200px] bg-gray-200/50 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
+    <div className={`
+      bg-gray-200/50 
+      border border-gray-400 
+      rounded-md 
+      p-4 
+      overflow-y-auto 
+      shadow-md 
+      ${className}
+    `}>
       {children}
     </div>
   );
@@ -20,12 +28,34 @@ function Box({ children, className = "" }: BoxProps) {
 export default function Banner() {
   return (
     <div
-      className="bg-center bg-cover text-black h-[500px] py-10"
+      className="
+        bg-center bg-cover 
+        text-black 
+        h-[500px] 
+        py-10
+      "
       style={{ backgroundImage: "url('/lake_banner.jpg')" }}
     >
-            <Box className="flex flex-row h-full  mx-auto px-4 w-[1000px]">
-                <div className="flex flex-row justify-center items-start w-full">
-                    <div className="flex flex-col gap-4 w-[800px] pr-[40px] items-start text-start">
+            <Box className="
+              flex flex-row 
+              h-full  
+              mx-auto 
+              px-4 
+              w-[80%]
+            ">
+                <div className="
+                  flex flex-row 
+                  justify-center 
+                  items-start 
+                  w-full
+                ">
+                    <div className="
+                      flex flex-col 
+                      gap-4 
+                      w-[800px] 
+                      pr-[40px] 
+                      items-start text-start
+                    ">
                         <h1 className="text-4xl font-bold">Hi, I&apos;m Beau!</h1>
                         <p className="text-base leading-relaxed mb-[10px]">
                         I&apos;m a recent graduate from UIUC, with a degree in engineering
@@ -35,7 +65,10 @@ export default function Banner() {
                         and have a nice stay :)
                         </p>
                     </div>
-                    <figure className="flex h-auto flex flex-col">
+                    <figure className="
+                      flex flex-col 
+                      h-auto
+                    ">
                         <Image
                             className="flex mr-[80px] w-80 h-auto"
                             src="/beau_birthday_2022_border.png"

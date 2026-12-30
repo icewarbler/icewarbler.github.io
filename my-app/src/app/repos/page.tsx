@@ -18,7 +18,7 @@ type BoxProps = {
 
 function Box({ children, className = "" }: BoxProps) {
   return (
-    <div className={`w-[700px] h-[200px] bg-gray-200 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
+    <div className={`bg-gray-200 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
       {children}
     </div>
   );
@@ -57,7 +57,7 @@ function RepoList() {
     <ul>
       {repos.map(repo => (
         <div key={repo.id} className="flex justify-center">
-          <Box className="flex mt-[20px] w-[1000px]">
+          <Box className="flex mt-[20px] w-[80%]">
             <li>
               <div className="flex flex-row">
                 <figure>

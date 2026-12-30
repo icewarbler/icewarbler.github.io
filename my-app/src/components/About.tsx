@@ -11,7 +11,14 @@ type BoxProps = {
 
 function Box({ children, className = "" }: BoxProps) {
   return (
-    <div className={`w-[700px] h-[200px] bg-gray-200/50 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
+    <div className={`
+      bg-gray-200/50 
+      border border-gray-400 
+      rounded-md 
+      p-4 
+      shadow-md 
+      ${className}
+    `}>
       {children}
     </div>
   );
@@ -34,26 +41,62 @@ function Arrow() {
 
 export default function About() {
   return (
-     <div className="bg-white bg-center bg-cover text-black h-[500px] py-10">
-            <Box className="flex flex-row h-full  mx-auto px-4 w-[1000px]">
-                <div className="flex flex-row justify-center items-start w-full">
-                    <div className="flex flex-col gap-4 w-[800px] pr-[40px] items-start text-start">
+     <div className="
+      bg-white bg-center bg-cover 
+      text-black 
+      h-[500px] 
+      py-10
+    ">
+            <Box className="flex flex-row h-full  mx-auto px-4 w-[80%] max-w-[1000px]">
+                <div className="
+                  flex flex-col md:flex-row 
+                  justify-center 
+                  items-center md:items-start 
+                  gap-6 
+                  w-full min-w-0
+                ">
+                    <div className="
+                      order-2 md:order-1 
+                      flex flex-col 
+                      gap-4 
+                      w-full min-w-0 md:max-w-[800px] 
+                      px-2 md:px-0 
+                      items-start text-start
+                    ">
                         <h1 className="text-4xl font-bold">About Me</h1>
                         <p className="text-base leading-relaxed">
                         Looking for education info, project info, and just general info? Click here! 
                         </p>
-                        <Link href="/about" className="flex col-row bg-transparent hover:bg-blue-500 text-blue-700 font-semibold hover:text-white py-2 px-4 border border-blue-500 hover:border-transparent rounded">
+                        <Link href="/about" className="
+                          inline-flex 
+                          items-center 
+                          gap-2 
+                          bg-transparent hover:bg-blue-500 
+                          text-blue-700 font-semibold hover:text-white 
+                          py-2 px-4 
+                          border border-blue-500 hover:border-transparent 
+                          rounded
+                        ">
                             Go to About
                             <Arrow />
                         </Link>
                     </div>
-                    <figure className="flex h-auto flex flex-col">
+                    <figure className="
+                      order-1 md:order-2 
+                      w-full max-w-[320px] min-w-0 
+                      shrink
+                    ">
                         <Image
-                            className="flex mr-[80px] w-80 h-auto"
-                            src="/beluga_above.jpg"
-                            alt="Beau"
-                            width={150}
-                            height={150}
+                            className="
+                              w-full max-w-[320px] 
+                              h-auto 
+                              object-contain 
+                              shrink
+                              "
+                            src="/beluga_doodle.jpg"
+                            alt="Beluga Whale"
+                            width={320}
+                            height={320}
                             priority
                             unoptimized
                         />

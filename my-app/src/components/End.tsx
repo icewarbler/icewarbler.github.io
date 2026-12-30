@@ -11,7 +11,7 @@ type BoxProps = {
 
 function Box({ children, className = "" }: BoxProps) {
   return (
-    <div className={`w-[700px] h-[200px] bg-gray-200/50 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
+    <div className={`bg-gray-200/50 border border-gray-400 rounded-md p-4 shadow-md ${className}`}>
       {children}
     </div>
   );
@@ -34,24 +34,63 @@ function Arrow() {
 
 export default function Banner() {
   return (
-     <div className="bg-white bg-center bg-cover text-black h-[500px] py-10">
-            <Box className="flex flex-row h-full  mx-auto px-4 w-[1000px]">
-                <div className="flex flex-row justify-center items-start w-full">
-                    <div className="flex flex-col gap-4 w-[800px] pr-[40px] items-start text-start">
+     <div className="
+      bg-white bg-center bg-cover 
+      text-black 
+      h-[500px] 
+      py-10
+    ">
+            <Box className="
+              flex flex-row 
+              h-full  
+              mx-auto 
+              px-4 
+              w-[80%] 
+              overflow-x-auto
+            ">
+                <div className="
+                  flex flex-col md:flex-row 
+                  justify-center 
+                  items-start 
+                  w-full
+                ">
+                    <div className="
+                      order-2 md:order-1 
+                      flex flex-col 
+                      gap-4 
+                      w-[800px] 
+                      pr-[40px] 
+                      items-start 
+                      text-start
+                    ">
                         <h1 className="text-4xl font-bold">Videos (coming soon!)</h1>
                         <p className="text-base leading-relaxed">
                         My father&apos;s youtube videos — mostly ghost-hunting and cemetery exploration. 
                         </p>
-                        <Link href="/videos" className="flex col-row bg-transparent hover:bg-blue-500 text-blue-700 font-semibold hover:text-white py-2 px-4 border border-blue-500 hover:border-transparent rounded">
+                        <Link 
+                          href="/videos" 
+                          className="
+                            flex col-row 
+                            bg-transparent hover:bg-blue-500 
+                            text-blue-700 
+                            font-semibold hover:text-white 
+                            py-2 px-4 
+                            border border-blue-500 hover:border-transparent 
+                            rounded
+                        ">
                             Go to Videos 
                             <Arrow />
                         </Link>
                     </div>
-                    <figure className="flex h-auto flex flex-col">
+                    <figure className="
+                      order-1 md:order-2 
+                      h-auto 
+                      flex flex-col
+                    ">
                         <Image
                             className="flex mr-[80px] w-80 h-auto"
                             src="/youtube-logo.jpg"
-                            alt="Beau"
+                            alt="Youtube Logo"
                             width={150}
                             height={150}
                             priority
